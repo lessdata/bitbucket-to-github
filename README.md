@@ -12,6 +12,7 @@ Looking forward, new alternatives may also be worth exploring, particularly plat
 <!-- [Entire](https://entire.com/blog/the-git-forge-for-agent-human-collaboration) -->
 <!-- [OpenAI Pando](https://openai.com/index/scaling-git-at-openai) -->
 <!-- [Pierre](https://openai.com/index/openai-to-acquire-pierre) -->
+<!-- [Meta Sapling](https://sapling-scm.com/) -->
 
 
 
