@@ -16,6 +16,7 @@ Looking forward, new alternatives may also be worth exploring, particularly plat
 <!-- [Jujutsu](https://github.com/jj-vcs/jj) -->
 <!-- [Archil](https://archil.com) -->
 <!-- [Netlify](https://www.netlify.com/blog/how-we-built-git-storage-for-millions/) -->
+<!-- [East River Source Control](https://ersc.io/blog/what-comes-after-git/) -->
 
 
 
