@@ -12,11 +12,12 @@ Looking forward, new alternatives may also be worth exploring, particularly plat
 <!-- [Entire](https://entire.com/blog/the-git-forge-for-agent-human-collaboration) -->
 <!-- [OpenAI Pando](https://openai.com/index/scaling-git-at-openai) -->
 <!-- [Pierre](https://openai.com/index/openai-to-acquire-pierre) -->
+<!-- [Cloudflare Artifacts](https://blog.cloudflare.com/artifacts-git-for-agents-beta/) -->
+<!-- [Netlify](https://www.netlify.com/blog/how-we-built-git-storage-for-millions/) -->
+<!-- [East River Source Control](https://ersc.io/blog/what-comes-after-git/) -->
 <!-- [Meta Sapling](https://sapling-scm.com/) -->
 <!-- [Jujutsu](https://github.com/jj-vcs/jj) -->
 <!-- [Archil](https://archil.com) -->
-<!-- [Netlify](https://www.netlify.com/blog/how-we-built-git-storage-for-millions/) -->
-<!-- [East River Source Control](https://ersc.io/blog/what-comes-after-git/) -->
 
 
 
