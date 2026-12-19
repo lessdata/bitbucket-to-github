@@ -20,7 +20,7 @@ Looking forward, new alternatives may also be worth exploring, particularly plat
 <!-- [Meta Sapling](https://sapling-scm.com/) -->
 <!-- [Jujutsu](https://github.com/jj-vcs/jj) -->
 <!-- [Archil](https://archil.com) -->
-
+<!-- [Zed Delta](https://delta.dev/blog/future-of-version-control) -->
 
 
 
